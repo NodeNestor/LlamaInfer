@@ -1,0 +1,6 @@
+@LlamaInfer_HostAddress = http://localhost:5037
+
+GET {{LlamaInfer_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

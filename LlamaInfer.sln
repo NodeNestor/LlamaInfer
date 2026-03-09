@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34616.47
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LlamaInfer", "LlamaInfer\LlamaInfer.csproj", "{E7D018C2-9D27-46A1-8F3F-1B854937D203}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E7D018C2-9D27-46A1-8F3F-1B854937D203}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E7D018C2-9D27-46A1-8F3F-1B854937D203}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E7D018C2-9D27-46A1-8F3F-1B854937D203}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E7D018C2-9D27-46A1-8F3F-1B854937D203}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1680BC0B-5AA2-4136-AAC4-3CB20CA20A81}
+	EndGlobalSection
+EndGlobal
